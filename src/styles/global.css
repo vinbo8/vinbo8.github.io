@@ -21,7 +21,7 @@ body {
 }
 
 body {
-  @apply font-body text-lg antialiased leading-7;
+  @apply font-body text-lg antialiased leading-7 tracking-[0.0125em];
   /* @apply flex flex-col; */
   @apply bg-accent;
   @apply text-fg;

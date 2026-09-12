@@ -8,6 +8,13 @@
     },
     {
         "type": "panel",
+        "conf": "Danish Society for Marxist Studies Conference",
+        "title": "Generative AI and the labour aristocracy",
+        "location": "Copenhagen",
+        "date": "02.10.2026"
+    },
+    {
+        "type": "panel",
         "conf": "Cyborg Workers",
         "title": "Digital dependency and financialisation",
         "location": "Brussels",
