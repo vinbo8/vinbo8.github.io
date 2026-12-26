@@ -16,7 +16,9 @@ const { papers } = Astro.props;
             //     {p.authors} ({p.year}). <b>{p.title}</b>. {p.prefix}<i>{p.venue}</i>.
             // </li>
             <li class="entry">
-                <a href={p.url}><b>{p.title}</b></a><br><p class="text-sm">{p.authors}<br>{p.venue} ({p.year}) {p.status && <i>[{p.status}]</i>}</p>
+                <a href={p.url}><b>{p.title}</b></a>
+                {/* {p.subtitle && <><br><p class="text-base"><i>{p.subtitle}</i></p></>} */}
+                <p class="text-base">{p.authors}. <i>{p.venue}</i>, {p.year}. {p.status && <i>[{p.status}]</i>}</p>
             </li>
         ))
     }

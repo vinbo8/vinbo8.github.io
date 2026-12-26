@@ -1,8 +1,17 @@
 [
     {
+        "tag": "review",
+        "title": "The master's tools",
+        "subtitle": "Review of Jathan Sadowski, \"The Mechanic and the Luddite: A Ruthless Criticism of Technology and Capitalism\"",
+        "authors": "Mostafa Abdou and Vinit Ravishankar",
+        "venue": "Radical Philosophy",
+        "year": 2026,
+        "url": "https://www.radicalphilosophy.com/reviews/the-masters-tools"
+    },
+    {
         "tag": "journal",
         "title": "Train and deploy: Expropriation and accumulation in the generative AI economy",
-        "authors": "Vinit Ravishankar, Markus Kienscherf",
+        "authors": "Vinit Ravishankar and Markus Kienscherf",
         "venue": "Capital & Class",
         "year": 2026,
         "url": "https://doi.org/10.1177/03098168261478525"
